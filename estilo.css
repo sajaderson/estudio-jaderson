@@ -1,0 +1,32 @@
+/* Identidade cyberpunk do Jaderson (cerebro/privado/marca/identidade-visual.md).
+   Sem fontes externas: nenhuma requisição a terceiros ao abrir a página. */
+:root{
+  --bg:#07051A; --painel:#120E2E; --borda:#2A2360;
+  --rosa:#FF2E97; --azul:#00E5FF; --roxo:#8B5CF6;
+  --texto:#F4F1FF; --apagado:#9A93C9;
+  --neon-rosa:0 0 12px #FF2E97aa, 0 0 32px #FF2E9766;
+  --f-titulo:"Chakra Petch","Segoe UI",system-ui,sans-serif;
+  --f-texto:Inter,"Segoe UI",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+body{
+  margin:0; min-height:100vh; color:var(--texto); font:16px/1.6 var(--f-texto);
+  background:
+    radial-gradient(60rem 30rem at 0 0, #8B5CF622, transparent 60%),
+    radial-gradient(50rem 30rem at 100% 100%, #00E5FF14, transparent 60%),
+    linear-gradient(#2A236033 1px, transparent 1px) 0 0/100% 40px,
+    var(--bg);
+}
+main{max-width:44rem; margin:0 auto; padding:4rem 1.25rem}
+.selo{color:var(--azul); font:600 .8rem var(--f-titulo); text-transform:uppercase; letter-spacing:.15em}
+h1{font:700 clamp(2rem,6vw,3rem)/1.1 var(--f-titulo); text-transform:uppercase; margin:.25rem 0 1rem}
+h1 span{color:var(--rosa); text-shadow:var(--neon-rosa)}
+h2{font:700 1.1rem var(--f-titulo); text-transform:uppercase; color:var(--azul); margin:0 0 .5rem}
+.lead{color:var(--apagado); font-size:1.1rem}
+section{background:var(--painel); border:1px solid var(--borda); border-radius:12px; padding:1.25rem 1.5rem; margin:1rem 0}
+section p{margin:.4rem 0}
+ul{padding-left:1.2rem; margin:.4rem 0}
+a{color:var(--rosa)}
+strong{color:var(--texto)}
+nav{display:flex; gap:1.5rem; margin-top:2rem}
+nav a{font:600 .95rem var(--f-titulo); text-transform:uppercase; letter-spacing:.05em}
